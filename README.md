@@ -13,8 +13,8 @@
 
 ## 📦 安装方式
 
-1. 将 `0-moran-link-router` 文件夹放入 ComfyUI 的 `custom_nodes` 目录下：
-   `ComfyUI/custom_nodes/0-moran-link-router`
+1. 将 `ComfyUI-Moran-LinkRouter` 文件夹放入 ComfyUI 的 `custom_nodes` 目录下：
+   `ComfyUI/custom_nodes/ComfyUI-Moran-LinkRouter`
 2. 重启 ComfyUI 后台，并刷新网页。
 3. 连线特效会自动生效！
 
@@ -26,7 +26,7 @@
 ## 📁 文件结构
 
 ```text
-0-moran-link-router/
+ComfyUI-Moran-LinkRouter/
 ├── __init__.py             # Python 入口（声明 WEB_DIRECTORY）
 ├── README.md               # 说明文档
 └── web/
